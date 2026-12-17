@@ -1,0 +1,1197 @@
+
+Gemini
+Nuevo chat
+Biblioteca
+Imágenes
+Programado
+Personalizar
+
+Más
+Nuevo cuaderno
+Evaluación e Investigacion nuevos proyectos
+Aprende a vender
+META, GOOGLE y campañas
+Todos los cuadernos
+Asistente Tareas y compromisos
+Traducción del zodiaco
+Skills de Claude para QA
+Cumpleaños 18 con 100k
+Generación de Enlace de WhatsApp
+RUTs chilenos válidos para pruebas
+Creación de cápsulas en Google Flow
+Solución para pistola de códigos no reconocida en tablet
+Ayuda con Business Model Canvas
+Financiamiento y Optimización de Tokens de Claude
+Correcciones de Front-End para Modal Mal Configurado
+Guía de Instalación de Winux
+Configurar dos WhatsApp Business
+Configuración para imprimir en couché
+Conversión de MB a GB
+Nombres para columna de rechazados
+Modificar imagen a trazo en Canva
+Guía para crear cuenta en Zoho Mail
+Solución para pagos de Google en Chile
+Generador de código de barras
+Restaurar controlador USB de impresora
+Legalidad de imágenes en POS chileno
+Cómo obtener carpeta tributaria SII
+Migrar documento de QA a tableros
+Configurar gaveta de dinero Xprinter
+Configuración de Impresora y Gaveta
+Conexión de Gaveta de Dinero
+Mejora Digital de Firma
+Infusiones caseras para el malestar estomacal
+Factorización de 2^(n+1) + 2^n
+Cotización Punto de Venta Económico
+Medidas de un Monitor
+Nombres Cósmicos para SaaS
+Alerta de Estafa por Tareas
+Solución al Error de Token Expirado
+Lectura de código de barras
+Nuevo fondo para destacar niños
+Solución a error de caché en SaaS
+Generación de imagen publicitaria
+Conversación con Gemini
+Esta es la investigación al 17 de diciembre de 2026, hecha con fuentes públicas (sitios de cada proveedor, prensa y normativa). No probé ninguna demo, así que las funciones son lo que cada uno declara.
+
+
+
+Resumen ejecutivo
+
+
+
+El mercado chileno se divide en tres grupos que casi no se tocan:
+
+
+
+Sector público: Rayen, Sistemas Expertos e InterSystems.
+
+SaaS generalistas para consultas privadas: Medilink, Reservo, Docfav, VitalDesk, entre otros.
+
+Herramientas específicas de kinesiología: Kenkomed, Kibo, KineBox y Fisiu.
+
+
+
+Tu producto, con su flujo de derivación a custodia, modalidad pública/Fonasa/Isapre, firma con anexos y auditoría, calza entre el segundo y el tercer grupo. La mayor oportunidad es la custodia verificable y cumplir la ley de verdad, no solo declararla. La mayor amenaza es Kenkomed, porque ya es kinésico, barato y se posiciona en las mismas leyes que tú.
+
+
+
+Los dos que ya conocías
+
+
+
+Rayen (CESFAM y hospitales de baja complejidad)
+
+
+
+Está presente en más del 76% de los establecimientos de atención primaria del país, y en 30 de los principales hospitales. avislatam txsplus
+
+Su apuesta actual es EMILIA, una capa de IA con modelos predictivos, rescate de horas y agentes de IA generativa dentro de la ficha. Declara interoperabilidad HL7/FHIR. Un CESFAM ya la usa para contactar por WhatsApp a mujeres con el PAP atrasado. IA aplicada a la salud: Mejor cobertura, reduce inasistencias y recupera horas de atención - TXS+ +2
+
+Debilidades visibles: en Punta Arenas su sistema de los CESFAM no conversa con el del hospital, lo que duplica exámenes y retrasa la contrarreferencia. Fiscalizaciones antiguas de la Superintendencia también reportan latencia e interrupciones frecuentes, que conviene tratar como dato histórico. ovejeronoticias superdesalud
+
+
+
+Sistemas Expertos (SEIS, hospitales)
+
+
+
+Su HIS se presenta como 100% hecho en Chile, con todo en un solo repositorio. Cubre agenda, referencia y contrarreferencia, receta electrónica y enfermería, entre otros módulos. sistemasexpertos
+
+Su ERP está integrado nativamente al HIS. Además lanzaron Medinet en 2017 para clínicas, centros médicos y consultas privadas, o sea que ya compiten también en privado. sistemasexpertos sistemasexpertos
+
+Ambos tienen una lectura parecida: venden a establecimientos grandes y no a un kinesiólogo independiente. Es mi inferencia, no algo que ellos digan.
+
+Competidores nuevos
+
+
+
+Kinesiología específica (los más cercanos a ti)
+
+
+
+Kenkomed (Concepción): ficha SOAP, 20 escalas validadas con cálculo automático, alertas de banderas rojas y amarillas, admisión por QR y agenda multi-box. Se declara alineado con las leyes 20.584 y 21.719, con auditoría en PDF. Sus planes parten en $16.500 + IVA al mes en plan anual, y el plan para un kinesiólogo con pacientes ilimitados cuesta $21.500. Es el competidor directo más fuerte. kenkomed
+
+Kibo: fichas SOAP/EVA, agenda a domicilio, detalle de sesiones para Isapre en un clic y resúmenes clínicos con IA. kibo
+
+KineBox Care: ficha y agenda más pautas de ejercicios en video con seguimiento de adherencia, además de kits físicos para el hogar. kinebox
+
+VitalDesk: módulo de kinesiología con EVA, goniometría y test de Daniels. Opera en varios países de Latinoamérica. vitaldesk vitaldesk
+
+Fisiu: producto joven, centrado en la evolución del dolor por zona corporal y la agenda. fisiu.vercel.app
+
+
+
+SaaS generalistas
+
+
+
+Medilink: tiene una página específica para kinesiólogos, con agenda, fichas y telemedicina. No publica precios y incluye notas clínicas con IA desde el plan básico. Software de Gestión Clínica para Kinesiólogos +2
+
+Reservo: buena opción para independientes y centros medianos, pero se queda corta para clínicas grandes. medesk
+
+Docfav: plantillas de kinesiología con consentimiento informado integrado y teleconsulta. pro.docfav.com
+
+FichaDigital: plan de entrada en $4.990 al mes (hasta 50 pacientes). Dice cumplir la Ley 19.628, que ya está desfasada frente a la 21.719. fichadigital
+
+
+
+Hospitalario
+
+
+
+InterSystems TrakCare ("Alma"): el Hospital de Coquimbo inició su implementación en 2025, con marcha blanca en urgencias. Es la competencia de fondo en alta complejidad. hospitalcoquimbo
+
+Contexto regulatorio
+
+Ley 21.719: rige plenamente desde el 1 de diciembre de 2026. Los datos de salud son sensibles, así que el cumplimiento deja de ser un argumento decorativo. nuvamed
+
+Ley 21.668 (interoperabilidad): hoy no hay obligación exigible ni fecha de cumplimiento, porque falta el reglamento del MINSAL. fhiron
+
+Conservación: la ficha debe guardarse al menos 15 años. totalmed
+
+Matriz de posicionamiento
+
+
+
+Es mi lectura de lo publicado, no está verificada con demos. "Parcial" significa que lo mencionan pero sin evidencia de profundidad.
+
+
+
+Dimensión Tu producto (prototipo) Rayen / SEIS Kenkomed Medilink / Reservo
+
+Foco kinésico Sí No Sí, muy fuerte Parcial
+
+Venta self-serve SaaS Sí No Sí Sí
+
+Firma, bloqueo y anexos Sí Parcial Parcial No evidente
+
+Consentimiento por canal Sí No evidente Parcial No evidente
+
+Auditoría inmutable Sí (diseño) Parcial Parcial (PDF) No evidente
+
+Puente público-privado Sí (diseño) Solo público No No
+
+FHIR Sí (diseño) Rayen lo declara No vi mención No vi mención
+
+IA clínica No Sí (EMILIA) Apoyo a decisión Sí (notas)
+
+Oportunidades
+
+Cumplimiento demostrable. Tu diseño tiene evaluación bloqueada con anexos, consentimiento separado para WhatsApp o correo, auditoría append-only y acceso de emergencia con revisión posterior. Los kinesiológicos hoy comunican la ley como una frase en el sitio; tú puedes mostrarla funcionando.
+
+Puente público-privado. Tu ficha ya contempla CESFAM/hospital y Fonasa/Isapre. Rayen e institucionales sufren con la contrarreferencia, y los SaaS privados ni la abordan.
+
+FHIR como diferenciador comercial. Hoy nadie del segmento kinésico lo muestra, y llegará con la 21.668.
+
+Centros y redes medianos. Rayen y SEIS son demasiado grandes y Kenkomed demasiado pequeño; hay espacio para equipos con varias sedes que necesitan gobernanza.
+
+Amenazas
+
+Kenkomed ya ocupa tu mensaje (kinesiología más leyes chilenas) y con precio bajo. Competir en precio contra él no conviene.
+
+La IA en notas clínicas ya es estándar (Medilink, Kibo). Si no la ofreces, te preguntarán por ella desde el primer día.
+
+Rayen tiene el cliente público casi capturado y está invirtiendo en IA.
+
+El piso de precio es muy bajo (FichaDigital en $4.990), lo que presiona a los SaaS individuales.
+
+Acciones recomendadas
+
+Esta semana, pide demos de Kenkomed, Kibo y VitalDesk (tienen prueba gratis o demo) y compara el flujo de firma, anexos y auditoría con el tuyo.
+
+Define el mensaje central como "ficha kinésica con custodia verificable" y evita competir con una lista de funciones.
+
+Planifica un módulo de notas con IA, pero con revisión humana obligatoria, para no quedar fuera de la conversación.
+
+Prepara un piloto con un centro que mezcle atención pública y privada, para probar el puente que nadie más ofrece.
+
+Una vez que MINSAL publique el reglamento de la 21.668, convierte tu adaptador FHIR en argumento de venta.
+
+
+
+Qué no pude confirmar: los precios de Medilink, Reservo y Rayen no son públicos, y no encontré datos de cuota de mercado en el segmento kinésico privado. Las declaraciones de seguridad y de FHIR vienen de los propios proveedores.
+
+
+
+Ayudame a generar una infografia comparativa que opciones tenemos para desarrollar
+
+Aquí tienes la infografía comparativa con el mapa del mercado, la matriz frente a los principales competidores, las cuatro opciones de desarrollo estratégico y el contexto regulatorio vigente en Chile:
+
+, generada por IA
+tengo una reunion de trabajo con unos colegas y la idea es tener un poco mas contexto de la competencia, sugierem que informacion podria presentar, y la comparativa no la hagas con el sistemas de fichas que te subi, por que eso ni lo pescaron cuando lo comparti, todavia estan en modo exploracion del mercado
+
+Como están en modo exploración de mercado, lo más útil para la reunión es abrir el mapa de qué está pasando afuera, qué problemas no están resueltos y qué señales muestran los competidores, sin entrar todavía en comparaciones técnicas con su sistema de fichas.
+
+1. Radiografía de los tres carriles del mercado (contexto general)
+En lugar de entrar en el detalle de cada producto, presenten cómo se organiza hoy la oferta según el tipo de cliente al que apunta:
+
+Gran escala / sector público y redes complejas: actores enfocados en hospitales, atención primaria o grandes centros, donde pesan la integración institucional, la interoperabilidad y la continuidad operativa, pero suelen ser rígidos o lentos para clínicas chicas/medianas.
+
+SaaS generalistas de gestión clínica: plataformas amplias de agenda, ficha y cobro/teleconsulta para consultas privadas o centros multidisciplinarios. Son rápidos de adoptar y conocidos, pero tienden a ser transversales y no siempre profundizan en flujos específicos de cada especialidad.
+
+Herramientas especializadas de nicho (ej. kinesiología): soluciones más enfocadas en la dinámica propia de la especialidad (escalas, evaluación, seguimiento, pautas o flujos particulares), muchas veces con precios accesibles y un discurso cercano a la normativa local.
+
+2. Qué mirar de la competencia en etapa de exploración
+Para que la conversación con tus colegas sea estratégica y no solo una lista de funciones, conviene agrupar lo que hacen los competidores en cuatro frentes:
+
+Propuesta central y mensaje: ¿compiten por precio de entrada, por comodidad/rapidez en agenda y ficha, por especialización clínica o por cumplimiento normativo?
+
+Adopción de IA y automatización: hoy muchas herramientas ya muestran resúmenes, notas o flujos asistidos por IA. Vale la pena discutir qué es ruido de marketing y qué resuelve fricciones reales del profesional.
+
+Cumplimiento y manejo de datos sensibles: con regulaciones de datos personales y salud cada vez más relevantes (como la Ley 21.719 vigente desde diciembre de 2026), observar qué declaran los actores vs. qué evidencia real dan de trazabilidad, permisos y resguardo.
+
+Huecos o fricciones visibles: dónde quedan cortos los jugadores actuales —por ejemplo, transiciones entre distintos niveles de atención, gobernanza en equipos/sedes intermedias, o flujos administrativos tediosos (seguros, derivaciones, seguimiento).
+
+3. Preguntas detonantes para alinear al equipo en la reunión
+Cerrar la exposición con 3 o 4 preguntas ayuda a convertir la exploración en decisiones concretas:
+
+¿Qué segmento nos interesa entender primero? (profesionales independientes, clínicas/centros medianos o entornos institucionales/mixtos).
+
+¿Qué fricción del día a día parece más dolorosa y menos resuelta según lo que vemos en el mercado?
+
+¿Dónde hay saturación (funciones básicas o promesas genéricas donde ya compiten muchos) y dónde podría haber un espacio diferenciado?
+
+¿Qué queremos validar con usuarios reales antes de definir cualquier alcance o funcionalidad?
+
+4. Próximo paso simple post-reunión
+Acordar 2 o 3 demos o revisiones rápidas de referentes distintos (por ejemplo, uno generalista, uno de nicho y uno con enfoque más robusto/institucional) con una misma pauta de observación: qué resuelve rápido, qué deja a medias y qué preguntas nos genera.
+
+Si quieres, dime de qué rubro o tipo de software es el proyecto que están explorando y armamos un guion de puntos o preguntas más afinado para la reunión.
+
+cree un repositorio en gihub, pero no me quedo bien configurado, no puedo ver la url para compartirla con mis colegas
+
+En la captura se ve que el repositorio FichaClinica ya existe y tiene dos archivos subidos (arquitectura-clinica-mejorada.svg y prototipo-front-flujo-kinesico.html), pero está configurado como Private. En GitHub no aparece un campo grande con la URL en el centro de la pantalla, sino en la barra del navegador o dentro del menú desplegable verde <> Code.   
+image_b25fac.png
+
+Sigue estos pasos para obtener la URL y asegurarte de que tus colegas puedan abrirla:
+
+1
+Copiar la URL desde el navegador o el botón Code
+1 min
+Copia la dirección completa desde la barra de direcciones de tu navegador o haz clic en el botón verde <> Code (arriba a la derecha sobre la lista de archivos) y copia la URL HTTPS.
+Verification: Al pegar el enlace en otro lado, ves una dirección con el formato [https://github.com/Ficha-clinica/FichaClinica](https://github.com/Ficha-clinica/FichaClinica) (o similar según la URL exacta que muestre tu navegador).
+
+2
+Revisar si el repositorio es privado o público
+2 min
+Junto al nombre FichaClinica aparece la etiqueta Private. Si tus colegas intentan abrir el enlace sin permiso, verán un error 404. Para compartirlo, decide si quieres mantenerlo privado e invitar colaboradores o cambiarlo a Public desde Settings (en la barra superior de pestañas del repositorio).
+Verification: En Settings > General (abajo, en Danger Zone), el estado del repositorio refleja si quedó como Public o Private.
+
+3
+Agregar a tus colegas si permanece privado
+2 min
+Si decides dejar el repositorio en Private, entra a Settings en la pestaña superior del repositorio, ve a Collaborators (o Manage access) e invita a tus colegas por su usuario o correo de GitHub.
+Verification: Cada colega figura en la lista de colaboradores con su invitación enviada o aceptada.
+
+ya quedo poublico, como paso la url?
+
+Para compartir el repositorio público FichaClinica, solo necesitas copiar y enviar su enlace directo.
+
+1
+Copiar la URL desde la barra del navegador
+Más rápido
+Estando dentro de la página principal de tu repositorio en GitHub, selecciona toda la dirección en la barra superior de tu navegador y cópiala (Ctrl + C en Windows o Cmd + C en Mac).
+Verification: Al pegarla en un chat o correo, verás un enlace similar a [https://github.com/Ficha-clinica/FichaClinica](https://github.com/Ficha-clinica/FichaClinica).
+
+2
+Copiar desde el botón verde Code
+Alternativa
+Haz clic en el botón verde <> Code ubicado arriba a la derecha de la lista de archivos, asegúrate de estar en la pestaña HTTPS y presiona el ícono de copiar (dos cuadrados) junto al enlace.
+Verification: El enlace copiado terminará en .git (puedes enviarlo así o borrar el .git final para que quede más limpio).
+
+3
+Comprobar que abre sin iniciar sesión
+Confirmación
+Abre una ventana de incógnito en tu navegador y pega el enlace que copiaste.
+Verification: Si ves los archivos arquitectura-clinica-mejorada.svg y prototipo-front-flujo-kinesico.html sin que GitHub te pida usuario ni contraseña, ya puedes enviárselo a tus colegas.
+
+pero yo quiero ver en un navegador el html
+
+GitHub no renderiza un archivo .html directamente en el navegador al abrirlo desde la lista de archivos de un repositorio (muestra el código o te pide descargarlo). Para verlo como página web interactiva, la forma más rápida desde un repositorio público es activar GitHub Pages o usar un visor web enlazado al archivo raw.
+
+1
+Activar GitHub Pages en el repositorio
+Recomendado · 2 min
+Entra a la pestaña Settings de tu repositorio FichaClinica, ve a Pages (en el menú lateral izquierdo), en Branch selecciona main y / (root), y guarda los cambios. Espera uno o dos minutos a que se publique el sitio.
+Verification: En la sección Pages aparecerá una URL pública con el formato https://<usuario-o-organizacion>.github.io/FichaClinica/prototipo-front-flujo-kinesico.html que puedes abrir y compartir directamente.
+
+2
+Abrir el archivo desde su enlace Raw en un visor HTML
+Rápido sin publicar
+Haz clic en prototipo-front-flujo-kinesico.html dentro del repositorio y luego presiona el botón Raw para obtener la URL directa del archivo ([raw.githubusercontent.com/](https://raw.githubusercontent.com/)...). Puedes usar un visor HTML en línea que acepte URLs o descargar el archivo y abrirlo con doble clic en tu navegador.
+Verification: Si abres el archivo descargado localmente, la barra de direcciones mostrará file:///.../prototipo-front-flujo-kinesico.html y verás la interfaz renderizada.
+
+Ese 404 ocurre porque GitHub Pages está buscando un archivo llamado index.html en la raíz de la carpeta (/FichaClinica/), y en tu repositorio el archivo se llama prototipo-front-flujo-kinesico.html.   
+image_b25fac.png
++ 1
+
+Para verlo directamente en el navegador sin errores:
+
+Opción rápida (sin renombrar nada): entra en tu navegador a [https://ficha-clinica.github.io/FichaClinica/prototipo-front-flujo-kinesico.html](https://ficha-clinica.github.io/FichaClinica/prototipo-front-flujo-kinesico.html) (escribe el nombre exacto del archivo al final de la URL).   
+image_b25fac.png
++ 1
+
+Opción limpia (para que abra directo en /FichaClinica/): en tu repositorio, haz clic en prototipo-front-flujo-kinesico.html, edítalo o súbelo nuevamente con el nombre index.html en la raíz del repositorio. Espera un par de minutos y recarga [https://ficha-clinica.github.io/FichaClinica/](https://ficha-clinica.github.io/FichaClinica/).   
+image_b25fac.png
++ 1
+
+Si al cargar el HTML notas que la imagen arquitectura-clinica-mejorada.svg no aparece, revisa que dentro del código HTML la ruta apunte a ./arquitectura-clinica-mejorada.svg (o arquitectura-clinica-mejorada.svg) respetando mayúsculas y minúsculas.   
+image_b25fac.png
++ 1
+
+cual de los 2 proototipos esta mas completo?
+
+Si medimos "más completo" por funcionalidad real, persistencia de datos y reglas del flujo clínico/normativo, está más completo Ficha kinésica_ prototipo.html. Si lo medimos por diseño visual, interfaz tipo aplicación y recorrido de cierre/auditoría, está más trabajado prototipo-front-flujo-kinesico.html.   
+Ficha kinésica_ prototipo.html
++ 1
+
+1. Comparativa directa entre ambos archivos
+Dimensión	Ficha kinésica_ prototipo.html	prototipo-front-flujo-kinesico.html
+Estado real y persistencia	
+Guarda en localStorage, permite crear y cambiar entre pacientes y conserva historial de sesiones, reevaluaciones y bitácora. 
+Ficha kinésica_ prototipo.html
+
+Funciona como maqueta interactiva en memoria (borradores y fases marcadas en sesión, sin guardar por paciente en localStorage). 
+prototipo-front-flujo-kinesico.html
+
+Reglas y bloqueos clínicos	
+Bloquea la evaluación inicial al firmar, exige anexos en lugar de editar/borrar sesiones y valida consentimientos antes de enviar por WhatsApp/correo. 
+Ficha kinésica_ prototipo.html
+
+Presenta formularios de 5 fases (derivación, evaluación, sesión, reevaluación y cierre), pero sin bloqueo real de registros ni validación de consentimiento. 
+prototipo-front-flujo-kinesico.html
+
+Custodia y derechos	
+Calcula fecha mínima de conservación (+15 años desde el último ingreso) y registra entregas de copia e incidentes de seguridad. 
+Ficha kinésica_ prototipo.html
+
+Incluye fase de cierre/custodia, resumen lateral y botón de auditoría con aviso de demostración, pero sin registro activo de eventos. 
+prototipo-front-flujo-kinesico.html
+
+Diseño y experiencia visual	
+Interfaz compacta y funcional con soporte de tema claro/oscuro y navegación por etapas. 
+Ficha kinésica_ prototipo.html
+
+Diseño más pulido tipo app con barra lateral, cabecera, panel lateral de resumen, progreso y diseño adaptable (responsive). 
+prototipo-front-flujo-kinesico.html
+
+2. ¿Cuál conviene usar según lo que necesites?
+Elige Ficha kinésica_ prototipo.html si quieres mostrar cómo se comporta el flujo y la trazabilidad (firma y bloqueo, anexos, consentimientos por canal, cálculo de los 15 años y registro de acciones) con datos que persisten al recargar.   
+Ficha kinésica_ prototipo.html
+
+Elige prototipo-front-flujo-kinesico.html si buscas una presentación visual más cuidada de las 5 etapas y del entorno de centro clínico, sabiendo que varias acciones son simuladas o informativas.   
+prototipo-front-flujo-kinesico.html
+
+Si quieres, podemos unir ambos: tomar la estética y estructura de prototipo-front-flujo-kinesico.html y conectar la lógica real de localStorage, bloqueo por firma, anexos y bitácora de Ficha kinésica_ prototipo.html.   
+Ficha kinésica_ prototipo.html
++ 1
+
+quisiera presentar un prototipo que permita a un profesional de la salud (kinesiologo en este caso) que podra registrar la informaciond e paciente, respaldarla, obtener los consentimientos solicitados por la ley y las funcionalidades de los sistemas de la competencia
+
+Para presentar un prototipo convincente frente a colegas, socios o evaluadores, conviene estructurarlo como un recorrido de valor extremo a extremo: desde el ingreso del paciente y el respaldo/custodia de la información, pasando por los consentimientos legales, hasta cómo se posiciona frente a lo que ya ofrece la competencia.
+
+1. Estructura sugerida para la presentación
+El problema cotidiano del kinesiólogo: tiempos perdidos en registros dispersos, dudas sobre qué consentimientos se pidieron y para qué canal, y el riesgo de perder o alterar información clínica.
+
+Demostración guiada del flujo en el prototipo: mostrar cómo se registra un paciente, cómo se documenta la atención y cómo se respalda/audita sin fricción.
+
+Cumplimiento y respaldo como base (no como adorno): mostrar cómo el sistema resguarda los datos y separa lo clínico de lo comunicacional o administrativo.
+
+Comparativa funcional con la competencia: explicar qué ya es estándar en el mercado (agenda, fichas, escalas, notas con IA) y qué resuelve tu prototipo que hoy suele quedar a medias o desconectado.
+
+2. Bloques clave que debe cubrir tu prototipo en la demo
+Registro de información del paciente y episodio clínico
+
+Datos de identificación, derivación/diagnóstico médico y modalidad de atención (pública, convenio, particular).
+
+Evaluación inicial, sesiones cronológicas, reevaluación y alta/continuidad.
+
+Evitar sobrescribir registros ya firmados: usar anexos o rectificaciones trazables.
+
+Respaldo, trazabilidad y custodia
+
+Copias de seguridad / persistencia clara del historial y cálculo o visibilidad de plazos de conservación (por ejemplo, la regla de 15 años en ficha clínica).
+
+Bitácora o registro de quién creó, modificó o consultó información, cuándo y desde qué flujo.
+
+Exportación o respaldo comprensible para el profesional o el centro.
+
+Consentimientos solicitados por la ley
+
+Separar claramente el consentimiento informado clínico (acto de atención/tratamiento) de los consentimientos específicos para usos no clínicos o canales externos (por ejemplo, envío de recordatorios o pautas por WhatsApp o correo, bajo la lógica de protección de datos sensibles como la Ley 21.719).
+
+Registrar fecha, hora y estado del consentimiento, y bloquear o alertar si se intenta usar un canal sin autorización.
+
+3. Funcionalidades de la competencia que vale la pena tener en el radar
+Para responder preguntas del tipo "¿y esto hace lo que hacen X o Y?", ten mapeados estos frentes que aparecen en los sistemas del mercado:
+
+De los sistemas de nicho kinésico: fichas orientadas a kinesiología (SOAP, escalas o dolor/EVA), seguimiento de evolución, pautas/ejercicios y reportes o comprobantes de sesiones.
+
+De los SaaS clínicos generalistas: agenda, recordatorios automatizados, teleconsulta, fichas rápidas y resúmenes/notas asistidas por IA.
+
+De los sistemas institucionales / de mayor escala: continuidad entre niveles o derivaciones, trazabilidad y estándares de interoperabilidad.
+
+4. Consejos prácticos para que la presentación funcione
+Usa un caso de ejemplo realista pero ficticio: muestra un paciente desde la derivación hasta una sesión y un anexo, en lugar de recorrer campos vacíos uno por uno.
+
+Deja explícito qué es prototipo y qué es arquitectura futura: aclara qué ya funciona en la pantalla (flujo, validaciones, registro de eventos) y qué requerirá backend, cifrado, permisos por rol o integraciones en una versión productiva.
+
+Cierra con una pregunta de validación: pide a tu equipo qué parte del flujo ahorra más tiempo o reduce más riesgo en una consulta real antes de sumar más funciones.
+
+Si quieres, dime si la presentación es para validar el concepto con colegas, buscar financiamiento/socios o definir el MVP, y afinamos el guion o los puntos de la demo.
+
+validar el concepto con colegas, definir el MVP de algo qque aplique inicialmente para kinesiologos pero que pueda extenderse a otros profesionales de la salud que trabajan de manera independiente y requieren llevar la informacion del paciente en forma organizada, segura y cumpliendo con la ley}
+
+Para validar el concepto con tus colegas y definir un MVP (Producto Mínimo Viable) que parta en kinesiología pero sirva de base para otros profesionales independientes de la salud (psicología, terapia ocupacional, fonoaudiología, nutrición, etc.), lo más sano es separar el núcleo transversal (orden, respaldo y ley) de la capa adaptable por especialidad.
+
+1. Cómo plantear la validación con tus colegas
+En lugar de preguntar "¿qué opinan de la pantalla?", conviene contrastar tres hipótesis de trabajo en la reunión:
+
+Hipótesis de dolor: el profesional independiente no busca "otro software más", sino evitar perder fichas, improvisar consentimientos y quedarse expuesto en privacidad/custodia de datos sensibles.
+
+Hipótesis de expansión: si el núcleo organiza bien la ficha, el respaldo y los consentimientos, cambiar el formulario clínico por profesión es mucho más fácil que rehacer la seguridad y la trazabilidad desde cero.
+
+Hipótesis de alcance del MVP: si intentamos meter agenda compleja, teleconsulta, facturación, IA y de todo desde el día uno, tardaremos demasiado en probarlo con profesionales reales.
+
+2. Definición del MVP (núcleo común + módulo inicial de kinesiología)
+A. Núcleo común (para kinesiología y futuros profesionales independientes)
+Ficha por paciente y episodio de atención: datos básicos, motivo/derivación, notas cronológicas y estado del proceso.
+
+Integridad y corrección sin borrar: bloqueo de registros cerrados/firmados y uso de anexos o rectificaciones trazables en vez de sobrescribir.
+
+Consentimientos separados y verificables: consentimiento del acto/atención distinto al de comunicación o envío por canales externos (con fecha, hora y estado).
+
+Respaldo y trazabilidad básica: guardado confiable, visibilidad de conservación/custodia y bitácora simple de acciones y accesos.
+
+B. Capa específica inicial: kinesiología
+Evaluación kinésica base: anamnesis, hallazgos funcionales, objetivos terapéuticos y dolor/escala básica.
+
+Registro de sesiones y reevaluación/alta: intervenciones realizadas, respuesta/tolerancia del paciente y pauta o decisión de continuidad.
+
+C. Qué dejar fuera del MVP (para iterar después)
+Integraciones complejas con prestadores institucionales, facturación/cobro avanzada, módulos de IA generativa o flujos hiperespecíficos de cada profesión antes de validar el núcleo.
+
+3. Qué mostrar en el prototipo durante la sesión
+Recorre un solo caso de ejemplo (por ejemplo, un paciente de kinesiología desde el ingreso y consentimientos hasta una sesión y un anexo/respaldo).
+
+Marca claramente qué ya resuelve el flujo y dónde se enchufaría otra especialidad (por ejemplo, cambiando solo los campos de evaluación y sesión sin tocar consentimientos ni trazabilidad).
+
+¿Con qué tipo de colegas vas a revisar esto (otros profesionales de la salud, desarrolladores/técnicos o socios de negocio), para afinar el enfoque de la conversación?
+
+una diseñadora de producto muuuy cuadrada y un kinesiologo que tiene clinica y atiende particula que es ecomo el producto owner del proyecto
+
+Con esos dos perfiles en la mesa, la reunión tiene mucho potencial si hablas el idioma de cada uno: estructura, criterios claros y trazabilidad para la diseñadora, y dolor operativo real, tiempos de consulta y trato con el paciente para el kinesiólogo PO.
+
+1. Cómo conectar con la diseñadora de producto ("muy cuadrada")
+Un perfil metódico y estructurado suele frenarse si ve un prototipo "a medias" sin reglas explícitas. Para ganártela a favor del MVP:
+
+Define reglas y estados antes que pantallas: explícale qué es núcleo común (transversal a profesionales independientes) vs. qué es módulo de kinesiología, y qué reglas son no negociables (por ejemplo: qué no se puede editar una vez firmado, qué requiere anexo y qué consentimiento habilita qué acción).
+
+Separa explícitamente "Prototipo / MVP" de "Versión futura": ponle un marco acotado para que no sienta que el alcance está desordenado ni que faltan piezas que todavía no toca construir.
+
+Pídele criterios de completitud y consistencia: apóyate en su rigor para detectar vacíos en el flujo (ej. qué pasa si falta un dato obligatorio, cómo se ve un registro bloqueado o cómo se muestra el estado de un consentimiento).
+
+2. Cómo aprovechar al kinesiólogo PO (con clínica y atención particular)
+Como atiende particular y conoce la dinámica de consulta, es tu termómetro de fricción real vs. teoría:
+
+Llévalo a casos de su día a día particular: pídele que recorra un paciente real (en términos de flujo, sin datos reales) y marque dónde pierde tiempo, dónde improvisa hoy o qué le da más tranquilidad legal y clínica.
+
+Contrasta el paso a "otros profesionales independientes": pregúntale qué parte de su flujo como kinesiólogo particular cree que se repite tal cual en colegas independientes (psicólogos, nutricionistas, terapeutas) y qué es puramente kinésico.
+
+Ponle freno a la "lista infinita de deseos": como PO clínico es fácil querer meter de todo; ayúdale a priorizar qué tiene que estar en el MVP para que valga la pena probarlo primero.
+
+3. Dinámica sugerida de 30–40 minutos para la reunión
+Encuadre (5 min): aclarar que el objetivo es validar el problema y acotar el MVP (núcleo transversal + base kinésica), no cerrar el diseño final de todo el sistema.
+
+Recorrido del flujo y reglas (15 min): mostrar el recorrido (ingreso/consentimientos → evaluación/sesiones → cierre/respaldo) y pedir a la diseñadora que señale inconsistencias o bordes sin resolver.
+
+Filtro de realidad clínica y alcance MVP (15 min): pedir al kinesiólogo que ordene lo imprescindible para trabajar tranquilo en consulta particular y qué puede esperar a una segunda iteración.
+
+Acuerdo de cierre (5 min): dejar anotado el alcance acordado del MVP y 1 o 2 dudas concretas a validar con otros profesionales.
+
+¿Quieres que armemos una tabla rápida de Qué entra en el MVP / Qué queda para después / Reglas clave lista para proyectar o compartir en esa reunión?
+
+si, como docuemnto para revisar, pero con harta table y esquema, no lleno de texto
+
+Voy a generar un documento de trabajo estructurado y visual para tu reunión con la diseñadora de producto y el kinesiólogo PO. Está organizado principalmente en tablas, matrices de decisión y un esquema de arquitectura modular para facilitar la revisión del alcance del MVP y las reglas del sistema sin exceso de texto.
+
+Definición de MVP y Reglas de Negocio - Ficha Clínica
+
+Edita directamente o con Gemini
+ Haz clic en cualquier parte para escribir y editar directamente, o selecciona texto para pedirle a Gemini que haga cambios. 
+El documento quedó listo para proyectar o imprimir en una sola hoja, con:
+
+Esquema de arquitectura modular (Capa Legal, Flujo de Episodio y Capa de Especialidad intercambiable).
+
+Matriz de alcance separando claramente qué entra en el MVP y qué queda para Fase 2.
+
+Tabla de reglas no negociables (bloqueos, anexos, filtro de canales y custodia de 15 años).
+
+Tabla de cierre con espacio para anotar acuerdos directamente en la reunión.
+
+y como junto eso con el prototipo?
+
+Para unir ese marco de trabajo (núcleo transversal + módulo kinésico + reglas de cumplimiento y validación del MVP) con tu prototipo actual, la clave es que el prototipo no parezca una simple pantalla suelta, sino la demostración viva de la arquitectura propuesta.
+
+En tu prototipo funcional (Ficha kinésica_ prototipo.html), ya tienes varias piezas clave: separación de consentimientos por canal, bloqueo de evaluación al firmar, anexos en lugar de borrar/editar, cálculo de los 15 años de custodia y registro de acciones. Lo que conviene hacer es alinear su recorrido y sus etiquetas con lo que vas a discutir con la diseñadora y el kinesiólogo PO.   
+Ficha kinésica_ prototipo.html
+
+1. Cómo conectar el documento/enfoque con el prototipo en la reunión
+Abre el prototipo como "prueba de concepto del núcleo": muéstrales que las reglas no negociables (no sobrescribir registros firmados, usar anexos, pedir consentimiento separado para WhatsApp/correo y mostrar el horizonte de conservación de 15 años) ya tienen una traducción concreta en la interfaz.
+
+Señala explícitamente qué es "núcleo" y qué es "kinesiología": en la demo, marca qué pantallas o campos pertenecen al núcleo reutilizable para otros profesionales independientes (ficha del episodio, consentimientos, anexos, bitácora/custodia) y cuáles son específicos de kinesiología (evaluación funcional, intervenciones/sesiones, reevaluación/pauta).
+
+Usa el prototipo para destrabar el debate del alcance (MVP vs. Fase 2): cuando el kinesiólogo PO pida mejoras o la diseñadora detecte bordes sin resolver, anoten directamente si ese ajuste es requisito del MVP o mejora posterior, sin perder el hilo del recorrido.
+
+
+Ficha kinésica_ prototipo.html
+2. Ajustes rápidos en el prototipo antes de la reunión (opcional)
+Si quieres que el prototipo acompañe aún mejor la conversación sin rehacerlo entero, bastan tres retoques ligeros sobre Ficha kinésica_ prototipo.html:   
+Ficha kinésica_ prototipo.html
+
+Etiquetar el núcleo vs. la especialidad: agregar una pequeña etiqueta o nota en las secciones indicando qué es Núcleo común y qué es Módulo kinesiología para facilitar la charla sobre expansión a otras profesiones independientes.
+
+Resaltar la regla de bloqueo y consentimiento en el momento justo: dejar muy visible el mensaje de bloqueo tras firmar la evaluación y el aviso cuando se intenta usar un canal externo sin consentimiento marcado.   
+Ficha kinésica_ prototipo.html
+
+Tener un paciente precargado limpio: asegurarte de tener un caso ficticio completo (derivación, consentimientos, evaluación firmada, al menos una sesión y un anexo) para no perder tiempo llenando campos vacíos durante la reunión.   
+Ficha kinésica_ prototipo.html
+
+genera un protoitipo nuevo que indique con alguna marca que es parte de un MVP y que no, y que es parte de lo que exige la ley, el prototipo en base a lo que te comparti
+
+Your HTML file is ready
+
+Ícono de HTML
+prototipo_mvp_ley_ficha_kinesica
+ HTML 
+Aquí tienes el nuevo prototipo (prototipo_mvp_ley_ficha_kinesica.html), que fusiona el diseño visual de prototipo-front-flujo-kinesico_2.html con toda la lógica funcional, persistencia y reglas de Ficha kinésica_ prototipo_2.html.   
+Ficha kinésica_ prototipo.html
++ 1
+
+Qué incluye este prototipo
+Etiquetas visuales en cada bloque para tu reunión con la diseñadora y el kinesiólogo PO:
+
+MVP (verde): lo que entra en la primera versión.
+
+Fase 2 · No MVP (gris punteado): lo que queda fuera del alcance inicial (agenda multi-box, escalas automáticas, notas con IA, exportación Isapre y conector HL7 FHIR).
+
+⚖ Ley (ámbar): exigencias legales (Ley 20.584 y Ley 21.719).
+
+Núcleo (azul) vs. Kine (violeta): separa lo transversal para otros profesionales de la salud de lo específico de kinesiología.
+
+Interruptores en la barra superior para mostrar u ocultar las etiquetas y las tarjetas de Fase 2 en vivo durante la presentación.
+
+Reglas reales funcionando en localStorage:
+
+Evaluación inicial que se bloquea al firmar y solo permite correcciones mediante anexos.
+
+Sesiones cronológicas inmutables con anexos.
+
+Validación de consentimiento separado antes de entregar pautas por WhatsApp o correo.
+
+Cálculo automático de 15 años mínimos de conservación, registro de entrega de copia gratuita, incidentes de seguridad y bitácora de auditoría.   
+Ficha kinésica_ prototipo.html
+
+Si quieres subirlo a tu repositorio de GitHub para que se vea directo en [https://ficha-clinica.github.io/FichaClinica/](https://ficha-clinica.github.io/FichaClinica/), solo renómbralo como index.html.
+
+
+
+
+
+
+
+Gemini es una IA y puede cometer errores.
+
+Se procesó y analizó mediante código
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficha Kinésica · Prototipo MVP y Cumplimiento Legal</title>
+<style>
+:root{
+  --ink:#192b34;--muted:#5c6e77;--line:#d8e2e4;--paper:#f3f6f5;--surface:#fff;
+  --teal:#147a74;--teal-dark:#0d5955;--teal-pale:#e6f4f1;
+  --mvp-bg:#e3f3ee;--mvp-tx:#0e624d;--mvp-bd:#9cd3c3;
+  --f2-bg:#f0f2f4;--f2-tx:#52616b;--f2-bd:#cfd6dc;
+  --ley-bg:#fff3e0;--ley-tx:#8f4f00;--ley-bd:#f0c37e;
+  --core-bg:#e8f0fa;--core-tx:#22538f;--core-bd:#b3cdf0;
+  --kine-bg:#f1ecfa;--kine-tx:#5a3999;--kine-bd:#cfc0ee;
+  --shadow:0 6px 20px rgba(21,47,53,.06);--r:12px
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.45 'Segoe UI',system-ui,-apple-system,sans-serif}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.shell{min-height:100vh;display:grid;grid-template-columns:240px minmax(0,1fr)}
+.sidebar{background:#fdfefe;border-right:1px solid var(--line);padding:20px 14px;display:flex;flex-direction:column;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;padding:0 6px}
+.brand-mark{width:34px;height:34px;background:var(--teal);color:#fff;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:18px}
+.brand b{font-size:15px}.brand small{display:block;color:var(--muted);font-size:11px}
+.nav-label{font-size:10px;color:#829197;font-weight:800;letter-spacing:1.1px;padding:0 8px;margin-bottom:6px;text-transform:uppercase}
+.nav{display:grid;gap:4px}
+.nav-item{display:flex;align-items:center;justify-content:space-between;padding:9px 10px;border-radius:9px;color:#51626a;font-size:13px;border:0;background:transparent;text-align:left;width:100%}
+.nav-item.active{color:var(--teal-dark);background:var(--teal-pale);font-weight:700}
+.nav-item:disabled{opacity:.65;cursor:default}
+.legend-box{background:#f7fafa;border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:7px;font-size:11px}
+.legend-box b{font-size:11px;color:var(--ink)}
+.badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;padding:2px 7px;border-radius:99px;border:1px solid transparent;white-space:nowrap;letter-spacing:.2px}
+.b-mvp{background:var(--mvp-bg);color:var(--mvp-tx);border-color:var(--mvp-bd)}
+.b-f2{background:var(--f2-bg);color:var(--f2-tx);border-color:var(--f2-bd)}
+.b-ley{background:var(--ley-bg);color:var(--ley-tx);border-color:var(--ley-bd)}
+.b-core{background:var(--core-bg);color:var(--core-tx);border-color:var(--core-bd)}
+.b-kine{background:var(--kine-bg);color:var(--kine-tx);border-color:var(--kine-bd)}
+.sidebar-foot{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+.main{min-width:0}
+.topbar{height:64px;background:rgba(255,255,255,.92);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 26px;position:sticky;top:0;z-index:5;backdrop-filter:blur(8px);gap:12px}
+.crumb{font-size:12px;color:var(--muted)}.crumb strong{color:var(--ink)}
+.top-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.toggle-pill{display:inline-flex;align-items:center;gap:7px;background:#f3f7f6;border:1px solid var(--line);border-radius:99px;padding:5px 11px;font-size:11px;font-weight:600;color:var(--ink)}
+.toggle-pill input{accent-color:var(--teal);margin:0}
+.content{max-width:1360px;margin:0 auto;padding:22px 26px 46px}
+.page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:var(--teal);font-weight:800;margin-bottom:4px}
+.page-head h1{margin:0;font-size:24px;letter-spacing:-.4px}
+.page-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.patient-bar{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.patient-bar .left{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.patient-bar select{padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;min-width:220px;font-weight:600;color:var(--ink)}
+.btn{border:1px solid var(--line);background:#fff;color:#33464f;border-radius:8px;padding:8px 13px;font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:#8cb9b1;background:#f7fbfa}
+.btn.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+.btn.primary:hover{background:var(--teal-dark)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.banner-demo{background:#fff8e6;border:1px solid #f0d799;color:#785200;border-radius:10px;padding:9px 13px;font-size:12px;margin-bottom:14px}
+.stepper{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:16px}
+.step{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 12px;text-align:left;display:flex;align-items:center;gap:9px;box-shadow:0 2px 6px rgba(0,0,0,.02)}
+.step.active{border-color:var(--teal);box-shadow:0 0 0 3px #e3f3f0}
+.step-no{width:28px;height:28px;flex:0 0 28px;border-radius:50%;background:#eef3f2;color:#5a6c74;display:grid;place-items:center;font-weight:800;font-size:12px}
+.step.active .step-no{background:var(--teal);color:#fff}
+.step.done .step-no{background:var(--mvp-bg);color:var(--mvp-tx);border:1px solid var(--mvp-bd)}
+.step-txt b{display:block;font-size:12px;color:var(--ink)}
+.step-txt small{display:block;font-size:10px;color:var(--muted)}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:16px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.panel-head{padding:16px 20px;border-bottom:1px solid #edf2f2;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.panel-head h2{margin:0;font-size:17px}
+.panel-head p{margin:4px 0 0;color:var(--muted);font-size:12px}
+.panel-body{padding:18px 20px}
+.sec-card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:14px;background:#fff}
+.sec-card.ley{border-left:4px solid #e09124;background:#fffdf9}
+.sec-card.f2{border-style:dashed;background:#fafbfc;opacity:.92}
+.sec-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.sec-head h3{margin:0;font-size:13px;color:var(--ink)}
+.badges{display:flex;gap:5px;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.f{display:flex;flex-direction:column;gap:4px;font-size:11px;font-weight:700;color:#465a62}
+.f.full{grid-column:1/-1}
+.f input,.f select,.f textarea{font:13px/1.4 inherit;color:var(--ink);background:#fff;border:1px solid #cfdadd;border-radius:8px;padding:8px 10px;min-height:38px;width:100%}
+.f textarea{min-height:68px;resize:vertical}
+.f input:disabled,.f select:disabled,.f textarea:disabled{background:#f3f6f6;color:#62727a}
+.f input[type=range]{padding:0;min-height:auto;accent-color:var(--teal)}
+.ck{display:flex;align-items:flex-start;gap:8px;font-size:13px;margin:6px 0;color:var(--ink)}
+.ck input{width:17px;height:17px;margin-top:2px;accent-color:var(--teal);flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips label{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:99px;padding:5px 11px;font-size:12px;background:#fff;cursor:pointer}
+.panel-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #edf2f2;padding:13px 20px;flex-wrap:wrap}
+.ent{border-left:4px solid var(--teal);background:#f6faf9;border-radius:0 8px 8px 0;padding:10px 12px;margin:9px 0}
+.ent-h{display:flex;justify-content:space-between;font-size:12px;font-weight:700;margin-bottom:4px}
+.ent p{margin:4px 0;font-size:13px}
+.an{border-top:1px dashed var(--line);margin-top:7px;padding-top:5px;font-size:12px;color:var(--muted)}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:9px}
+.kv div{background:#f4f8f7;border:1px solid #e1ecea;border-radius:9px;padding:10px}
+.kv span{display:block;font-size:10px;color:var(--muted);text-transform:uppercase;font-weight:700}
+.kv b{font-size:14px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid #ebf0f1}
+th{color:var(--muted);font-size:11px}
+.side{display:grid;gap:13px}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:15px;box-shadow:var(--shadow)}
+.side-card h3{margin:0 0 9px;font-size:13px}
+.side-card p{margin:0;font-size:12px;color:var(--muted)}
+.summary-row{display:flex;justify-content:space-between;font-size:12px;padding:5px 0;border-bottom:1px dashed #ebf0f1}
+.summary-row:last-child{border-bottom:0}
+.progress{height:7px;background:#eaf1f0;border-radius:99px;overflow:hidden;margin-top:8px}
+.progress i{display:block;height:100%;background:var(--teal);transition:width .2s}
+.hide-badges .badge-layer{display:none!important}
+.hide-f2 .sec-card.f2{display:none!important}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#192b34;color:#fff;padding:10px 16px;border-radius:10px;font-size:12px;display:none;z-index:20;box-shadow:0 10px 26px rgba(0,0,0,.2)}
+.tag-mini{display:inline-block;background:var(--teal-pale);color:var(--teal-dark);border-radius:99px;padding:2px 8px;font-size:11px;font-weight:600;margin:2px 4px 2px 0}
+.empty{color:var(--muted);font-style:italic;font-size:12px}
+.locked-banner{background:var(--ley-bg);border:1px solid var(--ley-bd);color:var(--ley-tx);border-radius:9px;padding:9px 12px;font-size:12px;font-weight:600;margin-bottom:12px}
+@media(max-width:1050px){.workspace{grid-template-columns:1fr}.stepper{grid-template-columns:repeat(5,minmax(130px,1fr));overflow-x:auto}}
+@media(max-width:800px){.shell{grid-template-columns:1fr}.sidebar{display:none}.grid{grid-template-columns:1fr}.f.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="shell" id="appRoot">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">k</div>
+      <div><b>Ficha Kinésica</b><small>Prototipo MVP + Ley</small></div>
+    </div>
+    <div>
+      <div class="nav-label">Flujo Clínico</div>
+      <nav class="nav">
+        <button class="nav-item active" type="button"><span>▣ Atenciones</span><span class="badge b-mvp">MVP</span></button>
+        <button class="nav-item" type="button" disabled><span>◷ Agenda multi-box</span><span class="badge b-f2">Fase 2</span></button>
+        <button class="nav-item" type="button" disabled><span>▤ Notas con IA</span><span class="badge b-f2">Fase 2</span></button>
+        <button class="nav-item" type="button" disabled><span>⇄ Conector FHIR</span><span class="badge b-f2">Fase 2</span></button>
+      </nav>
+    </div>
+    <div class="legend-box">
+      <b>Guía de etiquetas</b>
+      <div><span class="badge b-mvp">MVP</span> Entra en primera versión</div>
+      <div><span class="badge b-f2">Fase 2</span> Fuera del MVP inicial</div>
+      <div><span class="badge b-ley">⚖ Ley</span> Exigencia legal (20.584 / 21.719)</div>
+      <div><span class="badge b-core">Núcleo</span> Común a toda prof. salud</div>
+      <div><span class="badge b-kine">Kine</span> Módulo kinésico</div>
+    </div>
+    <div class="sidebar-foot">
+      <b>Modo validación de producto</b><br>
+      Diseñado para revisar alcance con Diseño de Producto y PO Clínico.
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb">Atenciones / <strong>Episodio clínico con trazabilidad</strong></div>
+      <div class="top-controls">
+        <label class="toggle-pill"><input type="checkbox" id="toggleBadges" checked> Mostrar etiquetas</label>
+        <label class="toggle-pill"><input type="checkbox" id="toggleF2" checked> Ver Fase 2 (fuera de MVP)</label>
+      </div>
+    </header>
+
+    <div class="content">
+      <div class="page-head">
+        <div>
+          <div class="eyebrow">Prototipo integrado · Núcleo + Kinesiología</div>
+          <h1>De la derivación a la custodia</h1>
+          <p>Combina la estructura visual del flujo clínico con la lógica funcional de bloqueo, anexos, consentimientos por canal y auditoría.</p>
+        </div>
+      </div>
+
+      <div class="banner-demo">
+        <strong>Prototipo con datos ficticios:</strong> no ingreses datos reales de pacientes. Todo se guarda localmente en este navegador sin cifrado para fines de demostración.
+      </div>
+
+      <div class="patient-bar">
+        <div class="left">
+          <select id="ptSelect" aria-label="Seleccionar paciente"></select>
+          <button class="btn" id="newPtBtn" type="button">+ Nuevo paciente</button>
+        </div>
+        <div class="badges badge-layer">
+          <span class="badge b-mvp">MVP</span>
+          <span class="badge b-core">Núcleo transversal</span>
+        </div>
+      </div>
+
+      <nav class="stepper" id="stepper" aria-label="Etapas de atención"></nav>
+
+      <div class="workspace">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <h2 id="panelTitle"></h2>
+              <p id="panelDesc"></p>
+            </div>
+            <div class="badges badge-layer" id="panelBadges"></div>
+          </div>
+          <div class="panel-body" id="panelBody"></div>
+          <div class="panel-foot" id="panelFoot"></div>
+        </section>
+
+        <aside class="side">
+          <section class="side-card">
+            <h3>Resumen del episodio</h3>
+            <div class="summary-row"><span>Modalidad</span><b id="sumMod">-</b></div>
+            <div class="summary-row"><span>Evaluación</span><b id="sumEval">Sin firmar</b></div>
+            <div class="summary-row"><span>Sesiones</span><b id="sumSes">0</b></div>
+            <div class="summary-row"><span>Consent. WhatsApp</span><b id="sumWa">No</b></div>
+            <div class="summary-row"><span>Consent. Correo</span><b id="sumMail">No</b></div>
+            <div class="progress"><i id="progBar" style="width:20%"></i></div>
+            <p style="margin-top:6px" id="progTxt">0 de 4 etapas clínicas completas</p>
+          </section>
+
+          <section class="side-card">
+            <h3>Reglas legales activas</h3>
+            <p style="margin-bottom:8px">Estas reglas operan dentro del prototipo:</p>
+            <div style="display:grid;gap:6px;font-size:12px">
+              <div><span class="badge b-ley">⚖ Ley 20.584</span> Evaluación firmada se bloquea; solo admite anexos.</div>
+              <div><span class="badge b-ley">⚖ Ley 20.584</span> Conservación mínima de 15 años desde el último registro.</div>
+              <div><span class="badge b-ley">⚖ Ley 21.719</span> Envío por WhatsApp/correo exige consentimiento separado.</div>
+              <div><span class="badge b-mvp">MVP</span> Auditoría append-only de acciones.</div>
+            </div>
+          </section>
+
+          <section class="side-card">
+            <h3>Fuera del MVP (Fase 2)</h3>
+            <p>Usa el interruptor superior <b>"Ver Fase 2"</b> para ocultar o mostrar las funciones futuras (IA clínica, agenda multi-box, interoperabilidad FHIR y escalas automáticas).</p>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const KEY = 'ficha-kine-mvp-ley-v1';
+const STAGES = [
+  { id: 1, short: 'Derivación', sub: 'Ingreso y consent.', title: '1. Derivación y agendamiento', desc: 'Registra identificación, origen de atención y consentimientos separados por canal.', badges: ['mvp','core','ley'] },
+  { id: 2, short: 'Evaluación', sub: 'Firma y bloqueo', title: '2. Evaluación kinésica inicial', desc: 'Contenido clínico obligatorio. Al firmar, la evaluación se bloquea y solo admite anexos.', badges: ['mvp','kine','ley'] },
+  { id: 3, short: 'Sesiones', sub: 'Registro cronológico', title: '3. Sesiones de tratamiento', desc: 'Las sesiones no se editan ni borran: cualquier ajuste posterior se agrega como anexo.', badges: ['mvp','kine','ley'] },
+  { id: 4, short: 'Reevaluación', sub: 'Alta y pauta', title: '4. Reevaluación y alta', desc: 'Decisión clínica y entrega de pauta validada contra el consentimiento del canal.', badges: ['mvp','kine','ley'] },
+  { id: 5, short: 'Custodia', sub: '15 años y auditoría', title: '5. Custodia y trazabilidad', desc: 'Conservación mínima de 15 años, derechos del paciente, incidentes y bitácora de accesos.', badges: ['mvp','core','ley'] }
+];
+
+const BADGE_HTML = {
+  mvp: '<span class="badge b-mvp">MVP</span>',
+  f2: '<span class="badge b-f2">Fase 2 · No MVP</span>',
+  ley: '<span class="badge b-ley">⚖ Ley</span>',
+  core: '<span class="badge b-core">Núcleo</span>',
+  kine: '<span class="badge b-kine">Kine</span>'
+};
+const bList = arr => `<div class="badges badge-layer">${arr.map(x => BADGE_HTML[x]).join('')}</div>`;
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt = t => new Date(t).toLocaleString('es-CL', {dateStyle:'short', timeStyle:'short'});
+const newP = () => ({ id:'p'+Date.now()+Math.floor(Math.random()*999), d:{}, e:{eva:4}, c:{}, s:[], r:[], ea:[], log:[], last:Date.now(), signed:false });
+
+let S;
+try { S = JSON.parse(localStorage.getItem(KEY)); } catch(e){}
+if (!S || !S.pts || !S.pts.length) {
+  const p = newP();
+  p.d = {
+    nombre: 'Paciente de ejemplo (ficticio)',
+    rut: '12.345.678-9',
+    nac: '1972-08-19',
+    contacto: '+56 9 0000 0000',
+    dir: 'Av. Ejemplo 456',
+    mod: 'Particular',
+    dx: 'Gonartrosis de rodilla derecha',
+    ex: 'Radiografía de rodilla AP/lateral'
+  };
+  p.c = { wa: false, mail: false, docs: false, ts: null };
+  p.log = [{ t: Date.now(), m: 'Ficha creada con datos de ejemplo' }];
+  S = { pts: [p], sel: p.id, stage: 1 };
+}
+
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} };
+const P = () => S.pts.find(x => x.id === S.sel) || S.pts[0];
+const get = (p, k) => k.split('.').reduce((o, x) => o?.[x], p);
+const set = (p, k, v) => { const a = k.split('.'), l = a.pop(); let o = p; a.forEach(x => o = o[x] ??= {}); o[l] = v; };
+const log = (p, m, touch) => { p.log.unshift({ t: Date.now(), m }); if (touch) p.last = Date.now(); };
+let tt;
+const toast = m => { const t = $('#toast'); t.textContent = m; t.style.display = 'block'; clearTimeout(tt); tt = setTimeout(() => t.style.display = 'none', 3400); };
+
+let locked = false;
+const dv = () => locked ? ' disabled' : '';
+const I = (l, k, t='text', full=false) => `<label class="f${full?' full':''}">${l}<input type="${t}" data-k="${k}" value="${esc(get(P(), k))}"${dv()}></label>`;
+const T = (l, k, full=false) => `<label class="f${full?' full':''}">${l}<textarea data-k="${k}"${dv()}>${esc(get(P(), k))}</textarea></label>`;
+const Sl = (l, k, opts) => `<label class="f">${l}<select data-k="${k}"${dv()}><option value="">Seleccionar</option>${opts.map(x => `<option${get(P(), k)===x?' selected':''}>${x}</option>`).join('')}</select></label>`;
+const Ck = (l, k) => `<label class="ck"><input type="checkbox" data-k="${k}"${get(P(), k)?' checked':''}${dv()}><span>${l}</span></label>`;
+const Rng = (l, k, val) => `<label class="f">${l}: <b class="rv">${val ?? get(P(), k) ?? 0}</b> / 10<input type="range" min="0" max="10" ${k?`data-k="${k}"`:'name="eva"'} value="${val ?? get(P(), k) ?? 0}"${dv()}></label>`;
+const done = (p, i) => [Boolean(p.d.nombre && p.d.rut && p.d.dx), p.signed, p.s.length > 0, p.r.length > 0, false][i];
+
+function renderS1(p) {
+  return `
+  <div class="sec-card">
+    <div class="sec-head"><h3>Identificación y modalidad</h3>${bList(['mvp','core'])}</div>
+    <div class="grid">
+      ${I('Nombre completo','d.nombre')}
+      ${I('RUT','d.rut')}
+      ${I('Fecha de nacimiento','d.nac','date')}
+      ${I('Teléfono o correo de contacto','d.contacto')}
+      ${I('Dirección','d.dir')}
+      ${Sl('Modalidad de atención','d.mod',['Particular','Convenio Fonasa o Isapre','Público (CESFAM u hospital)'])}
+    </div>
+  </div>
+  <div class="sec-card">
+    <div class="sec-head"><h3>Derivación y cita inicial</h3>${bList(['mvp','core'])}</div>
+    <div class="grid">
+      ${I('Diagnóstico médico (orden médica)','d.dx')}
+      ${I('Exámenes adjuntos (detalle)','d.ex')}
+      ${I('Fecha de primera cita','d.cf','date')}
+      ${I('Hora','d.ch','time')}
+    </div>
+  </div>
+  <div class="sec-card ley">
+    <div class="sec-head"><h3>Consentimientos separados por canal</h3>${bList(['mvp','ley','core'])}</div>
+    <p style="font-size:12px;color:var(--muted);margin:0 0 8px">Exigencia de Ley 21.719: los usos fuera del acto clínico requieren autorización expresa y trazable con fecha y hora.</p>
+    ${Ck('Enviar recordatorios de cita por WhatsApp','c.wa')}
+    ${Ck('Enviar recordatorios de cita por correo electrónico','c.mail')}
+    ${Ck('Enviar documentos o pautas por canal externo','c.docs')}
+    <div style="font-size:11px;color:var(--muted);margin-top:6px">${p.c.ts ? 'Última actualización: ' + fmt(p.c.ts) : 'Sin consentimientos registrados'}</div>
+  </div>
+  <div class="sec-card f2">
+    <div class="sec-head"><h3>Agendamiento multi-box y recordatorios automáticos</h3>${bList(['f2','core'])}</div>
+    <p style="font-size:12px;color:var(--muted);margin:0">Integración con agenda online, confirmación automática por WhatsApp y puente interoperable con CESFAM/hospital (HL7 FHIR · Ley 21.668).</p>
+  </div>`;
+}
+
+function renderS2(p) {
+  locked = p.signed;
+  const canSign = Boolean(p.e.motivo && p.e.diag && p.e.obj && p.e.ci);
+  let html = p.signed ? `<div class="locked-banner">⚖ Registro legal bloqueado: esta evaluación fue firmada y ya no puede editarse. Usa la sección de anexos para agregar correcciones.</div>` : '';
+  html += `
+  <div class="sec-card">
+    <div class="sec-head"><h3>Anamnesis y dolor basal</h3>${bList(['mvp','kine'])}</div>
+    <div class="grid">
+      ${T('Motivo de consulta *','e.motivo')}
+      ${T('Antecedentes relevantes','e.antec')}
+      ${T('Funcionalidad y contexto','e.func')}
+      ${Rng('Dolor (EVA)','e.eva')}
+    </div>
+  </div>
+  <div class="sec-card">
+    <div class="sec-head"><h3>Examen físico, diagnóstico y plan</h3>${bList(['mvp','kine'])}</div>
+    <div class="grid">
+      ${T('Movilidad / Fuerza / Postura','e.mov')}
+      ${T('Función respiratoria o neurológica','e.resp')}
+      ${T('Diagnóstico kinésico *','e.diag')}
+      ${T('Objetivos terapéuticos *','e.obj')}
+      ${Sl('Frecuencia estimada','e.frec',['1 vez por semana','2 veces por semana','3 veces por semana','Otra'])}
+    </div>
+  </div>
+  <div class="sec-card ley">
+    <div class="sec-head"><h3>Consentimiento informado clínico</h3>${bList(['mvp','ley','core'])}</div>
+    ${Ck('El paciente otorgó consentimiento informado para el tratamiento *','e.ci')}
+    ${Ck('Se realizó un primer abordaje terapéutico en esta sesión','e.ab')}
+  </div>`;
+  locked = false;
+  if (p.signed) {
+    html += `
+    <div class="sec-card ley">
+      <div class="sec-head"><h3>Anexos a la evaluación (sin sobrescribir)</h3>${bList(['mvp','ley','core'])}</div>
+      ${p.ea.length ? p.ea.map(a => `<div class="ent"><div class="ent-h"><span>Anexo registrado</span><span>${fmt(a.t)}</span></div><p>${esc(a.m)}</p></div>`).join('') : '<p class="empty">Sin anexos registrados.</p>'}
+      <label class="f" style="margin-top:8px">Agregar anexo correctivo o aclaratorio<textarea id="eax"></textarea></label>
+      <div style="margin-top:8px"><button class="btn" type="button" data-ea="1">Guardar anexo</button></div>
+    </div>`;
+  } else if (!canSign) {
+    html += `<p style="font-size:12px;color:var(--muted);margin:0 0 8px">Para firmar y bloquear completa: <b>Motivo de consulta</b>, <b>Diagnóstico kinésico</b>, <b>Objetivos terapéuticos</b> y el checkbox de <b>Consentimiento informado</b>.</p>`;
+  }
+  html += `
+  <div class="sec-card f2">
+    <div class="sec-head"><h3>Escalas clínicas validadas con cálculo automático y alertas</h3>${bList(['f2','kine'])}</div>
+    <p style="font-size:12px;color:var(--muted);margin:0">20 escalas kinésicas automáticas, alertas de banderas rojas/amarillas y dictado por voz con resumen IA.</p>
+  </div>`;
+  return html;
+}
+
+function renderS3(p) {
+  const nowVal = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 16);
+  return `
+  <form id="sf">
+    <div class="sec-card">
+      <div class="sec-head"><h3>Nueva sesión cronológica</h3>${bList(['mvp','kine','ley'])}</div>
+      <div class="grid">
+        <label class="f">Fecha y hora<input type="datetime-local" name="t" value="${nowVal}"></label>
+        ${Rng('Dolor (EVA) al finalizar', null, 0)}
+      </div>
+      <div style="margin:10px 0 6px;font-size:11px;font-weight:700;color:#465a62">Intervención realizada</div>
+      <div class="chips">
+        ${['Ejercicio terapéutico','Técnica manual','Agentes físicos','Reeducación del movimiento','Educación al paciente'].map(x => `<label><input type="checkbox" name="iv" value="${x}">${x}</label>`).join('')}
+      </div>
+      <div class="grid" style="margin-top:10px">
+        <label class="f full">Evolución y respuesta del paciente *<textarea name="evo" required></textarea></label>
+        <label class="f">Tolerancia<select name="tol"><option>Buena</option><option>Moderada</option><option>Baja</option></select></label>
+        <label class="f">Adherencia<select name="adh"><option>Alta</option><option>Media</option><option>Baja</option></select></label>
+      </div>
+      <div style="margin-top:12px"><button class="btn primary" type="submit">Guardar sesión (inmutable)</button></div>
+    </div>
+  </form>
+  <div class="sec-card ley">
+    <div class="sec-head"><h3>Historial de sesiones (corrección solo con anexos)</h3>${bList(['mvp','ley','core'])}</div>
+    ${p.s.length ? [...p.s].reverse().map(s => `
+      <div class="ent">
+        <div class="ent-h"><span>Sesión ${s.n}</span><span>${fmt(s.t)}</span></div>
+        <div>${s.iv.map(x => `<span class="tag-mini">${x}</span>`).join('')}</div>
+        <p>${esc(s.evo)}</p>
+        <div style="font-size:11px;color:var(--muted)">EVA: ${s.eva}/10 · Tolerancia: ${esc(s.tol)} · Adherencia: ${esc(s.adh)}</div>
+        ${(s.an||[]).map(a => `<div class="an"><b>Anexo ${fmt(a.t)}:</b> ${esc(a.m)}</div>`).join('')}
+        <details style="margin-top:6px"><summary style="cursor:pointer;font-size:12px;color:var(--teal-dark);font-weight:600">+ Agregar anexo a esta sesión</summary>
+          <textarea style="width:100%;margin:6px 0;min-height:60px;border:1px solid #cfdadd;border-radius:8px;padding:7px"></textarea>
+          <button class="btn" type="button" data-an="${s.n}">Guardar anexo</button>
+        </details>
+      </div>`).join('') : '<p class="empty">Aún no hay sesiones registradas.</p>'}
+  </div>
+  <div class="sec-card f2">
+    <div class="sec-head"><h3>Notas clínicas asistidas por IA</h3>${bList(['f2','kine'])}</div>
+    <p style="font-size:12px;color:var(--muted);margin:0">Generación de borrador SOAP con revisión humana obligatoria y videos de ejercicios con seguimiento de adherencia.</p>
+  </div>`;
+}
+
+function renderS4(p) {
+  return `
+  <form id="rf">
+    <div class="sec-card">
+      <div class="sec-head"><h3>Reevaluación y decisión clínica</h3>${bList(['mvp','kine'])}</div>
+      <div class="grid">
+        <label class="f full">Avance frente a la evaluación inicial *<textarea name="av" required></textarea></label>
+        ${Rng('Dolor (EVA) actual', null, 0)}
+        <label class="f">Decisión clínica<select name="dec"><option>Continuar tratamiento</option><option>Ajustar plan</option><option>Alta clínica</option><option>Alta voluntaria</option><option>Rechazo de tratamiento</option></select></label>
+        <label class="f full">Motivo y estado final<textarea name="mot"></textarea></label>
+      </div>
+    </div>
+    <div class="sec-card ley">
+      <div class="sec-head"><h3>Entrega de pauta (valida consentimiento de canal)</h3>${bList(['mvp','ley','core'])}</div>
+      <div class="grid">
+        <label class="f">Pauta en casa (ejercicios y cuidados)<textarea name="pau"></textarea></label>
+        <label class="f">Canal de entrega<select name="can"><option>En persona</option><option>WhatsApp</option><option>Correo</option></select></label>
+      </div>
+      <div style="margin-top:12px"><button class="btn primary" type="submit">Guardar reevaluación</button></div>
+    </div>
+  </form>
+  <div class="sec-card">
+    <div class="sec-head"><h3>Reevaluaciones registradas</h3>${bList(['mvp','kine'])}</div>
+    ${p.r.length ? [...p.r].reverse().map(r => `
+      <div class="ent">
+        <div class="ent-h"><span>${esc(r.dec)}</span><span>${fmt(r.t)}</span></div>
+        <p>${esc(r.av)}</p>
+        <div style="font-size:11px;color:var(--muted)">EVA: ${r.eva}/10 · Canal pauta: ${esc(r.can)} ${r.pau ? '· ' + esc(r.pau) : ''}</div>
+      </div>`).join('') : '<p class="empty">Aún no hay reevaluaciones registradas.</p>'}
+  </div>
+  <div class="sec-card f2">
+    <div class="sec-head"><h3>Exportación automática Isapre / Informe FHIR</h3>${bList(['f2','kine'])}</div>
+    <p style="font-size:12px;color:var(--muted);margin:0">Generación de detalle de sesiones para reembolso Isapre en un clic y resumen estructurado para contrarreferencia pública.</p>
+  </div>`;
+}
+
+function renderS5(p) {
+  const exp = new Date(p.last); exp.setFullYear(exp.getFullYear() + 15);
+  const st = p.r.length && /^Alta/.test(p.r[p.r.length - 1].dec) ? 'Alta' : 'En tratamiento';
+  return `
+  <div class="sec-card ley">
+    <div class="sec-head"><h3>Custodia y plazo mínimo legal</h3>${bList(['mvp','ley','core'])}</div>
+    <div class="kv">
+      <div><span>Estado del episodio</span><b>${st}</b></div>
+      <div><span>Último ingreso</span><b>${fmt(p.last)}</b></div>
+      <div><span>Conservación mínima (+15 años)</span><b>${exp.toLocaleDateString('es-CL')}</b></div>
+      <div><span>Registros</span><b>${p.s.length} sesiones · ${p.r.length} reeval.</b></div>
+    </div>
+  </div>
+  <div class="sec-card ley">
+    <div class="sec-head"><h3>Derechos del paciente e incidentes</h3>${bList(['mvp','ley','core'])}</div>
+    <div class="grid">
+      <label class="f">Registrar entrega de copia gratuita a<select id="cpw"><option>Titular</option><option>Representante legal</option><option>Heredero</option><option>Tercero con poder notarial</option><option>Tribunal</option></select></label>
+      <label class="f">Detalle / receptor<input id="cpn" placeholder="Opcional"></label>
+    </div>
+    <div style="margin:8px 0 14px"><button class="btn" type="button" data-copy="1">Registrar entrega de copia</button></div>
+    <label class="f">Registrar incidente de seguridad (pérdida de equipo, acceso no autorizado)<textarea id="inc"></textarea></label>
+    <div style="margin-top:8px"><button class="btn" type="button" data-inc="1">Registrar incidente</button></div>
+  </div>
+  <div class="sec-card ley">
+    <div class="sec-head"><h3>Registro de auditoría (append-only)</h3>${bList(['mvp','ley','core'])}</div>
+    <div class="tw">
+      <table>
+        <tr><th>Fecha y hora</th><th>Usuario</th><th>Acción registrada</th></tr>
+        ${p.log.slice(0, 25).map(l => `<tr><td>${fmt(l.t)}</td><td>Profesional (demo)</td><td>${esc(l.m)}</td></tr>`).join('')}
+      </table>
+    </div>
+  </div>
+  <div class="sec-card f2">
+    <div class="sec-head"><h3>Adaptador HL7 FHIR y portal del paciente</h3>${bList(['f2','core'])}</div>
+    <p style="font-size:12px;color:var(--muted);margin:0">Interoperabilidad cuando MINSAL publique el reglamento de la Ley 21.668 y descarga directa autenticada por el titular.</p>
+  </div>`;
+}
+
+function render() {
+  const p = P();
+  $('#ptSelect').innerHTML = S.pts.map(x => `<option value="${x.id}"${x.id===S.sel?' selected':''}>${esc(x.d.nombre)||'Paciente sin nombre'}</option>`).join('');
+  $('#stepper').innerHTML = STAGES.map((st, i) => `
+    <button class="step${S.stage===st.id?' active':''}${done(p,i)?' done':''}" type="button" data-st="${st.id}">
+      <span class="step-no">${done(p,i)?'✓':st.id}</span>
+      <span class="step-txt"><b>${st.short}</b><small>${st.sub}</small></span>
+    </button>`).join('');
+  const st = STAGES[S.stage - 1];
+  $('#panelTitle').textContent = st.title;
+  $('#panelDesc').textContent = st.desc;
+  $('#panelBadges').innerHTML = st.badges.map(x => BADGE_HTML[x]).join('');
+  $('#panelBody').innerHTML = [renderS1, renderS2, renderS3, renderS4, renderS5][S.stage - 1](p);
+
+  const foot = $('#panelFoot');
+  const canSign = Boolean(p.e.motivo && p.e.diag && p.e.obj && p.e.ci);
+  let rightBtn = '';
+  if (S.stage === 2 && !p.signed) rightBtn = `<button class="btn primary" type="button" data-sign="1"${canSign?'':' disabled'}>Firmar y bloquear evaluación</button>`;
+  else if (S.stage < 5) rightBtn = `<button class="btn primary" type="button" data-go="${S.stage+1}" data-save="1">Guardar y continuar →</button>`;
+  foot.innerHTML = `<button class="btn" type="button" data-go="${S.stage-1}"${S.stage===1?' disabled':''}>← Anterior</button><div>${rightBtn}</div>`;
+
+  // Sidebar summary
+  $('#sumMod').textContent = p.d.mod || 'Sin definir';
+  $('#sumEval').textContent = p.signed ? 'Firmada y bloqueada' : 'En borrador';
+  $('#sumSes').textContent = p.s.length;
+  $('#sumWa').textContent = p.c.wa ? 'Autorizado' : 'No autorizado';
+  $('#sumMail').textContent = p.c.mail ? 'Autorizado' : 'No autorizado';
+  const count = [0,1,2,3].filter(i => done(p, i)).length;
+  $('#progBar').style.width = (count * 25) + '%';
+  $('#progTxt').textContent = `${count} de 4 etapas clínicas completas`;
+  save();
+}
+
+$('#toggleBadges').addEventListener('change', e => $('#appRoot').classList.toggle('hide-badges', !e.target.checked));
+$('#toggleF2').addEventListener('change', e => $('#appRoot').classList.toggle('hide-f2', !e.target.checked));
+$('#ptSelect').addEventListener('change', e => { S.sel = e.target.value; log(P(), 'Consultó la ficha'); render(); });
+$('#newPtBtn').addEventListener('click', () => { const n = newP(); S.pts.push(n); S.sel = n.id; log(n, 'Ficha creada'); S.stage = 1; render(); });
+
+document.addEventListener('input', e => {
+  if (e.target.type === 'range') {
+    const b = e.target.parentNode.querySelector('.rv');
+    if (b) b.textContent = e.target.value;
+  }
+});
+
+document.addEventListener('change', e => {
+  const k = e.target.dataset.k;
+  if (!k) return;
+  const p = P();
+  set(p, k, e.target.type === 'checkbox' ? e.target.checked : e.target.value);
+  if (k.startsWith('c.')) { p.c.ts = Date.now(); log(p, 'Actualizó consentimientos separados', true); render(); }
+  else if (k === 'd.nombre' || k === 'd.mod' || k.startsWith('e.')) { save(); render(); }
+  else save();
+});
+
+document.addEventListener('submit', e => {
+  e.preventDefault();
+  const p = P(), f = e.target, fd = new FormData(f);
+  if (f.id === 'sf') {
+    const n = p.s.length + 1;
+    p.s.push({ n, t: new Date(fd.get('t')).getTime() || Date.now(), iv: fd.getAll('iv'), evo: fd.get('evo'), eva: fd.get('eva'), tol: fd.get('tol'), adh: fd.get('adh'), an: [] });
+    log(p, 'Registró sesión ' + n, true);
+    toast('Sesión ' + n + ' guardada. Ya no se puede editar: usa anexos.');
+  } else if (f.id === 'rf') {
+    const c = fd.get('can');
+    if ((c === 'WhatsApp' && !p.c.wa) || (c === 'Correo' && !p.c.mail)) {
+      return toast('Bloqueado por Ley 21.719: falta consentimiento separado para ' + c + ' (Etapa 1).');
+    }
+    p.r.push({ t: Date.now(), av: fd.get('av'), eva: fd.get('eva'), dec: fd.get('dec'), mot: fd.get('mot'), pau: fd.get('pau'), can: c });
+    log(p, 'Registró reevaluación: ' + fd.get('dec'), true);
+    toast('Reevaluación guardada.');
+  }
+  render();
+});
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  const p = P(), d = b.dataset;
+  if (d.st) { S.stage = +d.st; render(); scrollTo(0, 0); }
+  if (d.go) { if (d.save) log(p, 'Guardó etapa ' + S.stage, true); S.stage = +d.go; render(); scrollTo(0, 0); }
+  if (d.sign) { p.signed = true; log(p, 'Firmó y bloqueó evaluación inicial', true); toast('Evaluación firmada y bloqueada.'); render(); }
+  if (d.ea) { const v = $('#eax').value.trim(); if (!v) return; p.ea.push({ t: Date.now(), m: v }); log(p, 'Agregó anexo a evaluación', true); toast('Anexo agregado.'); render(); }
+  if (d.an) { const v = b.previousElementSibling.value.trim(); if (!v) return; p.s.find(x => x.n == d.an).an.push({ t: Date.now(), m: v }); log(p, 'Agregó anexo a sesión ' + d.an, true); toast('Anexo agregado a la sesión.'); render(); }
+  if (d.copy) { log(p, 'Entregó copia gratuita a: ' + $('#cpw').value + ($('#cpn').value ? ' (' + $('#cpn').value + ')' : '')); toast('Entrega de copia registrada en auditoría.'); render(); }
+  if (d.inc) { const v = $('#inc').value.trim(); if (!v) return toast('Describe brevemente qué ocurrió.'); log(p, 'Incidente de seguridad: ' + v); toast('Incidente registrado en bitácora.'); render(); }
+});
+
+render();
+</script>
+</body>
+</html>
+prototipo_mvp_ley_ficha_kinesica.html
+Mostrando prototipo_mvp_ley_ficha_kinesica.html.
